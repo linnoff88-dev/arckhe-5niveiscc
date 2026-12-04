@@ -1,16 +1,15 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>1.3 Cases completos | T1</title>
 <script src="https://cdn.tailwindcss.com"></script>
-<script>tailwind.config={darkMode:'class',theme:{extend:{colors:{primary:'#6C67BD',dark:{600:'#374151',700:'#1f2937',800:'#111827',900:'#0a0f1c'}}}}}</script>
+<script>tailwind.config={darkMode:'class',theme:{extend:{colors:{primary:'#FACC15',dark:{600:'#374151',700:'#1f2937',800:'#111827',900:'#0a0f1c'}}}}}</script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 body{font-family:'Inter',sans-serif}.dark body{background-color:#0a0f1c}
 html:not(.dark) body{background-color:#f8fafc}html:not(.dark) .bg-dark-900{background-color:#fff}html:not(.dark) .bg-dark-900\/95{background-color:rgba(255,255,255,.95)}html:not(.dark) .bg-dark-800{background-color:#f9fafb}html:not(.dark) .bg-dark-800\/50{background-color:rgba(249,250,251,.5)}html:not(.dark) .bg-dark-700{background-color:#f3f4f6}html:not(.dark) .bg-dark-600{background-color:#e5e7eb}html:not(.dark) .text-neutral-100{color:#111827}html:not(.dark) .text-neutral-300{color:#4b5563}html:not(.dark) .text-neutral-400{color:#6b7280}html:not(.dark) .text-neutral-500{color:#9ca3af}html:not(.dark) .border-dark-600{border-color:#d1d5db}html:not(.dark) [class*="bg-gradient-to"]{background-image:none!important}
-html:not(.dark) .text-primary{color:#6C67BD}html:not(.dark) .text-sky-400{color:#697B93}html:not(.dark) .hover\:text-sky-300:hover{color:#697B93}
+html:not(.dark) .text-primary{color:#a16207}html:not(.dark) .text-sky-400{color:#0369a1}html:not(.dark) .hover\:text-sky-300:hover{color:#0284c7}
 html:not(.dark) .text-emerald-400{color:#047857}html:not(.dark) .bg-emerald-500\/10{background-color:rgba(4,120,87,.08)}html:not(.dark) .bg-emerald-500\/20{background-color:rgba(4,120,87,.12)}html:not(.dark) .border-emerald-500\/30{border-color:rgba(4,120,87,.3)}html:not(.dark) .bg-emerald-600{background-color:#047857}html:not(.dark) .hover\:bg-emerald-500:hover{background-color:#059669}
 html:not(.dark) .text-red-400{color:#b91c1c}html:not(.dark) .bg-red-500\/10{background-color:rgba(185,28,28,.08)}html:not(.dark) .border-red-500\/30{border-color:rgba(185,28,28,.3)}
 html:not(.dark) .text-blue-400{color:#1d4ed8}html:not(.dark) .hover\:text-blue-400:hover{color:#1d4ed8}html:not(.dark) .hover\:bg-blue-500\/10:hover{background-color:rgba(29,78,216,.08)}
@@ -19,59 +18,31 @@ html:not(.dark) .text-amber-400{color:#b45309}html:not(.dark) .hover\:text-amber
 html:not(.dark) .text-teal-400{color:#0f766e}html:not(.dark) .hover\:text-teal-400:hover{color:#0f766e}html:not(.dark) .hover\:bg-teal-500\/10:hover{background-color:rgba(15,118,110,.08)}
 html:not(.dark) .text-rose-400{color:#be123c}html:not(.dark) .hover\:text-rose-400:hover{color:#be123c}html:not(.dark) .hover\:bg-rose-500\/10:hover{background-color:rgba(190,18,60,.08)}
 .prompt-block{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre-wrap;line-height:1.55}
-
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
 </style>
 </head>
 <body class="text-neutral-100">
 
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-14">
-<div class="flex items-center space-x-4"><a href="../../index.html" class="flex items-center space-x-2"><span class="text-2xl">ê°Å¸ÂªÅ</span><span class="font-bold text-lg hidden sm:inline">5 NêÂ­veis do Claude</span></a><span class="text-neutral-600">|</span><a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a></div>
+<div class="flex items-center space-x-4"><a href="../../index.html" class="flex items-center space-x-2"><span class="text-2xl">🪜</span><span class="font-bold text-lg hidden sm:inline">5 Níveis do Claude</span></a><span class="text-neutral-600">|</span><a href="https://linnoff88-dev.github.io/arckhe-5niveiscc" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a></div>
 <div class="flex items-center space-x-1 sm:space-x-2">
   <a href="index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-emerald-400 bg-emerald-500/10"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Entusiasta</span></a>
   <a href="../trilha2/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Iniciante</span></a>
-  <a href="../trilha3/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition"><span class="sm:hidden">T3</span><span class="hidden sm:inline">IntermediêÂ¡rio</span></a>
-  <a href="../trilha4/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition"><span class="sm:hidden">T4</span><span class="hidden sm:inline">AvanêÂ§ado</span></a>
+  <a href="../trilha3/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Intermediário</span></a>
+  <a href="../trilha4/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Avançado</span></a>
   <a href="../trilha5/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Arquiteto</span></a>
   <a href="../trilha6/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition"><span class="sm:hidden">T6</span><span class="hidden sm:inline">Prova</span></a>
   <button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition ml-1"><svg id="theme-toggle-dark-icon" class="hidden w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"/></svg><svg id="theme-toggle-light-icon" class="hidden w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0z" clip-rule="evenodd"/></svg></button>
 </div></div></div></nav>
 
 <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-<nav class="text-sm text-neutral-500 mb-6"><a href="../../index.html" class="hover:text-emerald-400">InêÂ­cio</a> / <a href="index.html" class="hover:text-emerald-400">Trilha 1</a> / <span class="text-neutral-300">MêÂ³dulo 1.3</span></nav>
+<nav class="text-sm text-neutral-500 mb-6"><a href="../../index.html" class="hover:text-emerald-400">Início</a> / <a href="index.html" class="hover:text-emerald-400">Trilha 1</a> / <span class="text-neutral-300">Módulo 1.3</span></nav>
 
 <header class="mb-10">
-<span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 mb-3">MêâDULO 1.3 êÂ· CASES COMPLETOS êÂ· ~40 min</span>
-<h1 class="text-3xl sm:text-4xl font-extrabold mb-3">ê°Å¸Å½Â¯ Cases reais worked-through</h1>
-<p class="text-lg text-neutral-300">TrêÂªs situaêÂ§êÂµes reais que vocêÂª (ou alguêÂ©m que conhece) jêÂ¡ viveu. Pra cada uma: o cenêÂ¡rio com restriêÂ§êÂ£o honesta, a primeira tentativa que falhou, por que falhou, o prompt final que funciona, o output esperado, variaêÂ§êÂµes testadas e o tempo economizado.</p>
+<span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 mb-3">MÓDULO 1.3 · CASES COMPLETOS · ~40 min</span>
+<h1 class="text-3xl sm:text-4xl font-extrabold mb-3">🎯 Cases reais worked-through</h1>
+<p class="text-lg text-neutral-300">Três situações reais que você (ou alguém que conhece) já viveu. Pra cada uma: o cenário com restrição honesta, a primeira tentativa que falhou, por que falhou, o prompt final que funciona, o output esperado, variações testadas e o tempo economizado.</p>
 <div class="mt-6 bg-emerald-500/10 border-l-4 border-emerald-500/30 rounded-lg p-4">
-<p class="text-sm text-neutral-300"><strong class="text-emerald-400">ê¢Å¡Â  NêÂ£o pule a "tentativa que falhou".</strong> O valor desse mêÂ³dulo estêÂ¡ em entender <em>por que</em> o prompt ruim êÂ© ruim. Decorar o prompt bom sem entender o erro = vocêÂª reproduz o erro em todo prompt seu daqui pra frente.</p>
+<p class="text-sm text-neutral-300"><strong class="text-emerald-400">⚠ Não pule a "tentativa que falhou".</strong> O valor desse módulo está em entender <em>por que</em> o prompt ruim é ruim. Decorar o prompt bom sem entender o erro = você reproduz o erro em todo prompt seu daqui pra frente.</p>
 </div>
 </header>
 
@@ -79,94 +50,94 @@ html:not(.dark) .text-rose-400{color:#be123c}html:not(.dark) .hover\:text-rose-4
 <section class="mb-16">
 <div class="flex items-start space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">1</span>
-<div><div class="text-xs font-bold text-emerald-400 mb-1">CASE 1</div><h2 class="text-2xl font-bold">ê°Å¸âÂ§ Responder reclamaêÂ§êÂ£o espinhosa de cliente</h2></div>
+<div><div class="text-xs font-bold text-emerald-400 mb-1">CASE 1</div><h2 class="text-2xl font-bold">📧 Responder reclamação espinhosa de cliente</h2></div>
 </div>
 
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-5">
-<h3 class="text-lg font-bold mb-3">CenêÂ¡rio</h3>
-<p class="text-neutral-300 mb-3">Maria trabalha no atendimento de uma loja de mêÂ³veis online. Cliente comprou um guarda-roupa hêÂ¡ 40 dias, prazo de entrega era 30. Cliente mandou e-mail êÂ s 23h ontem:</p>
-<blockquote class="border-l-4 border-red-500/30 pl-4 italic text-neutral-300 mb-3">"VocêÂªs me venderam um produto fantasma. 40 dias e nada. JêÂ¡ comprei outro em outro lugar. Quero meu dinheiro de volta AGORA ou vou pra reclame aqui, Procon, e processar."</blockquote>
-<p class="text-neutral-300"><strong class="text-emerald-400">RestriêÂ§êÂµes reais:</strong> a loja nêÂ£o pode cancelar o pedido (jêÂ¡ saiu da fêÂ¡brica, chega em 5 dias). PolêÂ­tica da empresa: oferece 15% de desconto + frete grêÂ¡tis em compra futura. Maria tem 30 min antes da prêÂ³xima call e êÂ© o primeiro dia dela respondendo VIP.</p>
+<h3 class="text-lg font-bold mb-3">Cenário</h3>
+<p class="text-neutral-300 mb-3">Maria trabalha no atendimento de uma loja de móveis online. Cliente comprou um guarda-roupa há 40 dias, prazo de entrega era 30. Cliente mandou e-mail às 23h ontem:</p>
+<blockquote class="border-l-4 border-red-500/30 pl-4 italic text-neutral-300 mb-3">"Vocês me venderam um produto fantasma. 40 dias e nada. Já comprei outro em outro lugar. Quero meu dinheiro de volta AGORA ou vou pra reclame aqui, Procon, e processar."</blockquote>
+<p class="text-neutral-300"><strong class="text-emerald-400">Restrições reais:</strong> a loja não pode cancelar o pedido (já saiu da fábrica, chega em 5 dias). Política da empresa: oferece 15% de desconto + frete grátis em compra futura. Maria tem 30 min antes da próxima call e é o primeiro dia dela respondendo VIP.</p>
 </div>
 
 <div class="bg-red-500/10 border border-red-500/30 rounded-lg p-5 mb-5">
-<h3 class="font-bold text-red-400 mb-2">ê¢ÂÅ Primeira tentativa (o que NêÆO funciona)</h3>
-<div class="bg-dark-800/50 rounded p-3 prompt-block text-sm text-neutral-400 mb-3">Me ajuda a responder esse cliente que reclamou da entrega: "VocêÂªs me venderam um produto fantasma..."</div>
-<p class="text-sm text-neutral-300 mb-2"><strong class="text-red-400">O que Claude devolveu:</strong> um e-mail genêÂ©rico "lamento o ocorrido, entendo sua frustraêÂ§êÂ£o, peêÂ§o desculpas em nome da empresa" ê¢â¬â sem oferta concreta, sem informaêÂ§êÂ£o êÂºtil, sem tom que cliente espera de uma marca cuidadosa. O cliente responderia "lero-lero" e a coisa escalaria.</p>
+<h3 class="font-bold text-red-400 mb-2">❌ Primeira tentativa (o que NÃO funciona)</h3>
+<div class="bg-dark-800/50 rounded p-3 prompt-block text-sm text-neutral-400 mb-3">Me ajuda a responder esse cliente que reclamou da entrega: "Vocês me venderam um produto fantasma..."</div>
+<p class="text-sm text-neutral-300 mb-2"><strong class="text-red-400">O que Claude devolveu:</strong> um e-mail genérico "lamento o ocorrido, entendo sua frustração, peço desculpas em nome da empresa" — sem oferta concreta, sem informação útil, sem tom que cliente espera de uma marca cuidadosa. O cliente responderia "lero-lero" e a coisa escalaria.</p>
 <p class="text-sm text-neutral-300"><strong class="text-red-400">Por que falhou:</strong> 4 problemas comuns do N1:</p>
 <ul class="text-sm text-neutral-300 space-y-1 ml-4 mt-2">
-<li>ê¢â¬Â¢ NêÂ£o disse <strong>quem Claude deve ser</strong> (papel) ê¢â¬â Claude virou ChatGPT corporativo padrêÂ£o</li>
-<li>ê¢â¬Â¢ NêÂ£o passou <strong>contexto da restriêÂ§êÂ£o</strong> (nêÂ£o pode cancelar, oferta possêÂ­vel) ê¢â¬â Claude inventa o que nêÂ£o pode</li>
-<li>ê¢â¬Â¢ NêÂ£o pediu <strong>formato</strong> (e-mail formal? WhatsApp? telefone?) ê¢â¬â saêÂ­da genêÂ©rica que serve pra tudo e nada</li>
-<li>ê¢â¬Â¢ NêÂ£o definiu <strong>tom</strong> ê¢â¬â saiu o tom "robêÂ´ empêÂ¡tico", o pior dos dois mundos</li>
+<li>• Não disse <strong>quem Claude deve ser</strong> (papel) — Claude virou ChatGPT corporativo padrão</li>
+<li>• Não passou <strong>contexto da restrição</strong> (não pode cancelar, oferta possível) — Claude inventa o que não pode</li>
+<li>• Não pediu <strong>formato</strong> (e-mail formal? WhatsApp? telefone?) — saída genérica que serve pra tudo e nada</li>
+<li>• Não definiu <strong>tom</strong> — saiu o tom "robô empático", o pior dos dois mundos</li>
 </ul>
 </div>
 
 <div class="bg-emerald-500/10 border border-emerald-500/30 rounded-lg p-5 mb-5">
-<h3 class="font-bold text-emerald-400 mb-3">ê¢Åâ¦ Prompt final que funciona</h3>
-<div class="bg-dark-800/50 rounded p-4 prompt-block text-sm text-neutral-200">Aja como gerente de atendimento sêÂªnior de uma marca de mêÂ³veis premium online. Tom: firme, humano, sem clichêÂª de "lamento o ocorrido". VocêÂª admite o erro real (atraso de 10 dias passou do aceitêÂ¡vel) sem se desculpar 3 vezes na mesma frase.
+<h3 class="font-bold text-emerald-400 mb-3">✅ Prompt final que funciona</h3>
+<div class="bg-dark-800/50 rounded p-4 prompt-block text-sm text-neutral-200">Aja como gerente de atendimento sênior de uma marca de móveis premium online. Tom: firme, humano, sem clichê de "lamento o ocorrido". Você admite o erro real (atraso de 10 dias passou do aceitável) sem se desculpar 3 vezes na mesma frase.
 
 Contexto:
-- Cliente Maria Silva comprou guarda-roupa hêÂ¡ 40 dias, prazo era 30
-- O produto saiu da fêÂ¡brica ontem, chega em 5 dias êÂºteis (rastreio: BR123456)
-- NêÂ£o posso cancelar o pedido nessa fase
-- Posso oferecer: 15% de desconto + frete grêÂ¡tis em compra futura (vêÂ¡lido 90 dias)
-- Cliente ameaêÂ§ou Reclame Aqui, Procon, processo. EstêÂ¡ com razêÂ£o na frustraêÂ§êÂ£o.
+- Cliente Maria Silva comprou guarda-roupa há 40 dias, prazo era 30
+- O produto saiu da fábrica ontem, chega em 5 dias úteis (rastreio: BR123456)
+- Não posso cancelar o pedido nessa fase
+- Posso oferecer: 15% de desconto + frete grátis em compra futura (válido 90 dias)
+- Cliente ameaçou Reclame Aqui, Procon, processo. Está com razão na frustração.
 
 Cliente mandou:
-"VocêÂªs me venderam um produto fantasma. 40 dias e nada. JêÂ¡ comprei outro em outro lugar. Quero meu dinheiro de volta AGORA ou vou pra reclame aqui, Procon, e processar."
+"Vocês me venderam um produto fantasma. 40 dias e nada. Já comprei outro em outro lugar. Quero meu dinheiro de volta AGORA ou vou pra reclame aqui, Procon, e processar."
 
-Escreva o e-mail de resposta. Estrutura obrigatêÂ³ria:
-1. Reconhecimento direto do erro (1 parêÂ¡grafo curto, sem 'peêÂ§o desculpas em nome da empresa')
-2. InformaêÂ§êÂ£o concreta nova (data de chegada, rastreio)
-3. Limite honesto (nêÂ£o cancelo nessa fase + razêÂ£o têÂ©cnica clara)
+Escreva o e-mail de resposta. Estrutura obrigatória:
+1. Reconhecimento direto do erro (1 parágrafo curto, sem 'peço desculpas em nome da empresa')
+2. Informação concreta nova (data de chegada, rastreio)
+3. Limite honesto (não cancelo nessa fase + razão técnica clara)
 4. Oferta concreta (o desconto + frete)
-5. PrêÂ³ximo passo proativo (eu te ligo amanhêÂ£ 14h pra confirmar recebimento?)
+5. Próximo passo proativo (eu te ligo amanhã 14h pra confirmar recebimento?)
 
-RestriêÂ§êÂµes:
-- MêÂ¡x. 180 palavras
-- NêÂ£o usar "infelizmente", "lamentamos", "compreendemos sua frustraêÂ§êÂ£o"
-- Tratar cliente como adulto, nêÂ£o como crianêÂ§a brava
-- Final pessoal: assinatura "Maria Silva ê¢â¬â Atendimento [Loja]"</div>
+Restrições:
+- Máx. 180 palavras
+- Não usar "infelizmente", "lamentamos", "compreendemos sua frustração"
+- Tratar cliente como adulto, não como criança brava
+- Final pessoal: assinatura "Maria Silva — Atendimento [Loja]"</div>
 </div>
 
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-5">
-<h3 class="font-bold text-emerald-400 mb-3">ê°Å¸âÂ¤ Output esperado (exemplo real)</h3>
+<h3 class="font-bold text-emerald-400 mb-3">📤 Output esperado (exemplo real)</h3>
 <div class="bg-dark-700/50 rounded p-4 text-sm text-neutral-300 italic">
-<strong>Assunto:</strong> Seu guarda-roupa ê¢â¬â atraso confirmado e o que vou fazer<br><br>
+<strong>Assunto:</strong> Seu guarda-roupa — atraso confirmado e o que vou fazer<br><br>
 Sra. Maria,<br><br>
-VocêÂª estêÂ¡ certa em estar irritada. Trinta dias era o prazo, hoje sêÂ£o quarenta, e nenhuma justificativa que eu der apaga isso.<br><br>
-O que posso te dar agora êÂ© informaêÂ§êÂ£o concreta: o produto saiu da fêÂ¡brica ontem (rastreio BR123456) e chega ao seu endereêÂ§o entre 17 e 19 de maio. Nessa fase nêÂ£o consigo cancelar a remessa ê¢â¬â o item jêÂ¡ estêÂ¡ em rota.<br><br>
-Pelo atraso, deixo registrado em sua conta um voucher de 15% + frete grêÂ¡tis pra qualquer compra nos prêÂ³ximos 90 dias. VocêÂª usa sêÂ³ se quiser.<br><br>
-Quero te ligar amanhêÂ£ êÂ s 14h pra confirmar que estêÂ¡ tudo ok. Se preferir outro horêÂ¡rio ou outro canal, me responde aqui e eu adapto.<br><br>
+Você está certa em estar irritada. Trinta dias era o prazo, hoje são quarenta, e nenhuma justificativa que eu der apaga isso.<br><br>
+O que posso te dar agora é informação concreta: o produto saiu da fábrica ontem (rastreio BR123456) e chega ao seu endereço entre 17 e 19 de maio. Nessa fase não consigo cancelar a remessa — o item já está em rota.<br><br>
+Pelo atraso, deixo registrado em sua conta um voucher de 15% + frete grátis pra qualquer compra nos próximos 90 dias. Você usa só se quiser.<br><br>
+Quero te ligar amanhã às 14h pra confirmar que está tudo ok. Se preferir outro horário ou outro canal, me responde aqui e eu adapto.<br><br>
 Maria Silva<br>
 Atendimento [Loja]
 </div>
-<p class="text-sm text-neutral-400 mt-3">Esse êÂ© o tipo de resposta que <strong class="text-emerald-400">nêÂ£o escala</strong> a situaêÂ§êÂ£o. Cliente sente que foi tratado como adulto, recebeu informaêÂ§êÂ£o nova, e tem um prêÂ³ximo passo claro.</p>
+<p class="text-sm text-neutral-400 mt-3">Esse é o tipo de resposta que <strong class="text-emerald-400">não escala</strong> a situação. Cliente sente que foi tratado como adulto, recebeu informação nova, e tem um próximo passo claro.</p>
 </div>
 
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-5">
-<h3 class="font-bold text-emerald-400 mb-3">ê°Å¸ââ¬ 4 variaêÂ§êÂµes que testamos</h3>
+<h3 class="font-bold text-emerald-400 mb-3">🔀 4 variações que testamos</h3>
 <div class="space-y-3 text-sm text-neutral-300">
-<div><strong class="text-emerald-400">VariaêÂ§êÂ£o A ê¢â¬â Cliente B2B (compra corporativa):</strong> trocamos "Sra. Maria" por nome + cargo, removemos voucher (B2B usa NC/desconto na prêÂ³xima fatura), adicionamos seêÂ§êÂ£o "atualizaremos PO e nota fiscal".</div>
-<div><strong class="text-emerald-400">VariaêÂ§êÂ£o B ê¢â¬â Cliente jêÂ¡ êÂ© repeat buyer:</strong> abrimos reconhecendo histêÂ³rico ("vocêÂª êÂ© cliente desde 2021"), trocamos voucher por algo de maior valor (entrega expressa prêÂ³xima compra, montagem grêÂ¡tis).</div>
-<div><strong class="text-emerald-400">VariaêÂ§êÂ£o C ê¢â¬â Resposta por WhatsApp:</strong> mesma lêÂ³gica, mas em 3-4 mensagens curtas, sem assunto, sem assinatura formal, mais conversacional.</div>
-<div><strong class="text-emerald-400">VariaêÂ§êÂ£o D ê¢â¬â Caso processo jêÂ¡ foi aberto:</strong> trocamos "nêÂ£o cancelo nessa fase" por linguagem mais cuidada juridicamente, adicionamos linha "estou compartilhando seu caso com nosso jurêÂ­dico apenas pra registro interno".</div>
+<div><strong class="text-emerald-400">Variação A — Cliente B2B (compra corporativa):</strong> trocamos "Sra. Maria" por nome + cargo, removemos voucher (B2B usa NC/desconto na próxima fatura), adicionamos seção "atualizaremos PO e nota fiscal".</div>
+<div><strong class="text-emerald-400">Variação B — Cliente já é repeat buyer:</strong> abrimos reconhecendo histórico ("você é cliente desde 2021"), trocamos voucher por algo de maior valor (entrega expressa próxima compra, montagem grátis).</div>
+<div><strong class="text-emerald-400">Variação C — Resposta por WhatsApp:</strong> mesma lógica, mas em 3-4 mensagens curtas, sem assunto, sem assinatura formal, mais conversacional.</div>
+<div><strong class="text-emerald-400">Variação D — Caso processo já foi aberto:</strong> trocamos "não cancelo nessa fase" por linguagem mais cuidada juridicamente, adicionamos linha "estou compartilhando seu caso com nosso jurídico apenas pra registro interno".</div>
 </div>
 </div>
 
 <div class="bg-amber-500/10 border border-amber-500/30 rounded-lg p-5 mb-5">
-<h3 class="font-bold text-amber-400 mb-2">ê¢Å¡Â  Erros comuns ao adaptar pro seu contexto</h3>
+<h3 class="font-bold text-amber-400 mb-2">⚠ Erros comuns ao adaptar pro seu contexto</h3>
 <ul class="text-sm text-neutral-300 space-y-2">
-<li>ê¢â¬Â¢ <strong>Omitir a restriêÂ§êÂ£o real do negêÂ³cio</strong> (o que VOCêÅ  pode oferecer) ê¢â¬â Claude inventa polêÂ­ticas ou promete o que vocêÂª nêÂ£o tem.</li>
-<li>ê¢â¬Â¢ <strong>Esquecer "nêÂ£o use estas palavras"</strong> ê¢â¬â "lamentamos", "infelizmente" voltam imediatamente. Vetar explicitamente cada uma.</li>
-<li>ê¢â¬Â¢ <strong>NêÂ£o dar o prêÂ³ximo passo concreto</strong> (data, horêÂ¡rio, aêÂ§êÂ£o) ê¢â¬â sem isso, cliente fica "ok, e agora?" e a coisa se arrasta.</li>
-<li>ê¢â¬Â¢ <strong>Tratar cliente como crianêÂ§a</strong> ("compreendemos sua frustraêÂ§êÂ£o") ê¢â¬â adulto reconhece adulto. Tom direto êÂ© mais respeitoso.</li>
+<li>• <strong>Omitir a restrição real do negócio</strong> (o que VOCÊ pode oferecer) — Claude inventa políticas ou promete o que você não tem.</li>
+<li>• <strong>Esquecer "não use estas palavras"</strong> — "lamentamos", "infelizmente" voltam imediatamente. Vetar explicitamente cada uma.</li>
+<li>• <strong>Não dar o próximo passo concreto</strong> (data, horário, ação) — sem isso, cliente fica "ok, e agora?" e a coisa se arrasta.</li>
+<li>• <strong>Tratar cliente como criança</strong> ("compreendemos sua frustração") — adulto reconhece adulto. Tom direto é mais respeitoso.</li>
 </ul>
 </div>
 
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h3 class="font-bold text-emerald-400 mb-2">ê°Å¸âÅ  MêÂ©tricas reais</h3>
+<h3 class="font-bold text-emerald-400 mb-2">📊 Métricas reais</h3>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
 <div><div class="text-2xl font-bold text-emerald-400">3 min</div><div class="text-xs text-neutral-500">tempo total</div></div>
 <div><div class="text-2xl font-bold text-emerald-400">~25 min</div><div class="text-xs text-neutral-500">economizados</div></div>
@@ -180,90 +151,90 @@ Atendimento [Loja]
 <section class="mb-16">
 <div class="flex items-start space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">2</span>
-<div><div class="text-xs font-bold text-emerald-400 mb-1">CASE 2</div><h2 class="text-2xl font-bold">ê°Å¸âÂ¡ Preparar reuniêÂ£o de "ideias novas" amanhêÂ£ 9h</h2></div>
+<div><div class="text-xs font-bold text-emerald-400 mb-1">CASE 2</div><h2 class="text-2xl font-bold">💡 Preparar reunião de "ideias novas" amanhã 9h</h2></div>
 </div>
 
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-5">
-<h3 class="text-lg font-bold mb-3">CenêÂ¡rio</h3>
-<p class="text-neutral-300 mb-3">Carlos êÂ© gerente de produto de uma fintech B2B (gestêÂ£o de comissêÂ£o pra times de venda). Diretor mandou ontem 18h: <em>"amanhêÂ£ 9h, traz 5 ideias pra aumentar retenêÂ§êÂ£o de clientes pagantes na faixa de R$ 500-2000/mêÂªs. Mostra ROI estimado."</em></p>
-<p class="text-neutral-300"><strong class="text-emerald-400">RestriêÂ§êÂµes reais:</strong> Carlos tem 1h disponêÂ­vel hoje êÂ  noite (filhos dormem 22h). EstêÂ¡ cansado, criatividade no chêÂ£o. Tem que entregar 5 ideias <em>diferentes</em> entre si (nêÂ£o 5 variaêÂ§êÂµes da mesma) e cada uma com defesa quantitativa bêÂ¡sica.</p>
+<h3 class="text-lg font-bold mb-3">Cenário</h3>
+<p class="text-neutral-300 mb-3">Carlos é gerente de produto de uma fintech B2B (gestão de comissão pra times de venda). Diretor mandou ontem 18h: <em>"amanhã 9h, traz 5 ideias pra aumentar retenção de clientes pagantes na faixa de R$ 500-2000/mês. Mostra ROI estimado."</em></p>
+<p class="text-neutral-300"><strong class="text-emerald-400">Restrições reais:</strong> Carlos tem 1h disponível hoje à noite (filhos dormem 22h). Está cansado, criatividade no chão. Tem que entregar 5 ideias <em>diferentes</em> entre si (não 5 variações da mesma) e cada uma com defesa quantitativa básica.</p>
 </div>
 
 <div class="bg-red-500/10 border border-red-500/30 rounded-lg p-5 mb-5">
-<h3 class="font-bold text-red-400 mb-2">ê¢ÂÅ Primeira tentativa</h3>
-<div class="bg-dark-800/50 rounded p-3 prompt-block text-sm text-neutral-400 mb-3">Me dêÂ¡ 5 ideias pra aumentar retenêÂ§êÂ£o de clientes B2B</div>
-<p class="text-sm text-neutral-300 mb-2"><strong class="text-red-400">O que Claude devolveu:</strong> "1. Programa de fidelidade 2. NPS recorrente 3. Customer Success dedicado 4. Onboarding melhor 5. ReuniêÂµes trimestrais". GenêÂ©rico, sem dimensionamento, indistinguêÂ­vel de qualquer slide do LinkedIn.</p>
-<p class="text-sm text-neutral-300"><strong class="text-red-400">Por que falhou:</strong> faltou tudo. Sem contexto do produto (fintech B2B comissêÂ£o), sem segmento (R$ 500-2k/mêÂªs), sem critêÂ©rio de diferenêÂ§a ("ideias <em>diferentes</em>", nêÂ£o variaêÂ§êÂµes), sem requisito de ROI estimado.</p>
+<h3 class="font-bold text-red-400 mb-2">❌ Primeira tentativa</h3>
+<div class="bg-dark-800/50 rounded p-3 prompt-block text-sm text-neutral-400 mb-3">Me dá 5 ideias pra aumentar retenção de clientes B2B</div>
+<p class="text-sm text-neutral-300 mb-2"><strong class="text-red-400">O que Claude devolveu:</strong> "1. Programa de fidelidade 2. NPS recorrente 3. Customer Success dedicado 4. Onboarding melhor 5. Reuniões trimestrais". Genérico, sem dimensionamento, indistinguível de qualquer slide do LinkedIn.</p>
+<p class="text-sm text-neutral-300"><strong class="text-red-400">Por que falhou:</strong> faltou tudo. Sem contexto do produto (fintech B2B comissão), sem segmento (R$ 500-2k/mês), sem critério de diferença ("ideias <em>diferentes</em>", não variações), sem requisito de ROI estimado.</p>
 </div>
 
 <div class="bg-emerald-500/10 border border-emerald-500/30 rounded-lg p-5 mb-5">
-<h3 class="font-bold text-emerald-400 mb-3">ê¢Åâ¦ Prompt final que funciona</h3>
-<div class="bg-dark-800/50 rounded p-4 prompt-block text-sm text-neutral-200">Aja como diretor de Product Growth de uma fintech B2B SaaS. VocêÂª êÂ© cêÂ©tico com "best practices" êÂ³bvias e prefere ideias especêÂ­ficas com ROI defensêÂ¡vel.
+<h3 class="font-bold text-emerald-400 mb-3">✅ Prompt final que funciona</h3>
+<div class="bg-dark-800/50 rounded p-4 prompt-block text-sm text-neutral-200">Aja como diretor de Product Growth de uma fintech B2B SaaS. Você é cético com "best practices" óbvias e prefere ideias específicas com ROI defensável.
 
 Contexto do produto:
-- Fintech B2B que automatiza cêÂ¡lculo e pagamento de comissêÂ£o pra times de venda
+- Fintech B2B que automatiza cálculo e pagamento de comissão pra times de venda
 - ICP: empresas com 5-50 vendedores
-- Churn atual: 6% mensal no plano R$ 500/mêÂªs, 3% mensal no plano R$ 2000/mêÂªs
-- Causas top de churn (de entrevistas): (1) "nêÂ£o uso direito", (2) "achei concorrente mais barato", (3) "trocamos de CRM"
-- CAC mêÂ©dio: R$ 1200. LTV atual: R$ 8400.
+- Churn atual: 6% mensal no plano R$ 500/mês, 3% mensal no plano R$ 2000/mês
+- Causas top de churn (de entrevistas): (1) "não uso direito", (2) "achei concorrente mais barato", (3) "trocamos de CRM"
+- CAC médio: R$ 1200. LTV atual: R$ 8400.
 
 Tarefa:
 Gere 5 ideias pra reduzir churn nessa faixa. Cada ideia precisa ser:
-- EspecêÂ­fica (nêÂ£o "melhorar UX"; algo que dêÂ¡ pra comeêÂ§ar em 2 semanas)
-- DIFERENTE das outras 4 (categorias distintas: produto, comercial, customer success, integraêÂ§êÂ£o, pricing ê¢â¬â pode escolher 5 das 5)
-- Com estimativa de impacto no churn (em pp, com premissa explêÂ­cita)
+- Específica (não "melhorar UX"; algo que dá pra começar em 2 semanas)
+- DIFERENTE das outras 4 (categorias distintas: produto, comercial, customer success, integração, pricing — pode escolher 5 das 5)
+- Com estimativa de impacto no churn (em pp, com premissa explícita)
 - Com custo estimado (R$ + pessoas/semana)
 - Com risco principal (o que pode dar errado)
 
 Formato: tabela markdown com colunas: Ideia | Categoria | Por que ataca o churn | Impacto estimado (pp) | Custo (R$/sem) | Risco principal
 
-Ao final: ranking sua 1êÂª escolha + 1 parêÂ¡grafo defendendo por que.
+Ao final: ranking sua 1ª escolha + 1 parágrafo defendendo por que.
 
-RestriêÂ§êÂµes:
-- NêÂ£o usar "programa de fidelidade", "NPS", "Customer Success" como ideia (sêÂ£o clichêÂªs)
-- Cada ideia tem que ter nêÂºmero especêÂ­fico de premissa</div>
+Restrições:
+- Não usar "programa de fidelidade", "NPS", "Customer Success" como ideia (são clichês)
+- Cada ideia tem que ter número específico de premissa</div>
 </div>
 
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-5">
-<h3 class="font-bold text-emerald-400 mb-3">ê°Å¸âÂ¤ Trecho do output (1 das 5 ideias)</h3>
+<h3 class="font-bold text-emerald-400 mb-3">📤 Trecho do output (1 das 5 ideias)</h3>
 <div class="bg-dark-700/50 rounded p-4 text-sm text-neutral-300">
-<p><strong>Ideia 3 ê¢â¬â "Conector nativo com os 3 CRMs mais usados"</strong></p>
-<p class="mt-2"><strong class="text-emerald-400">Categoria:</strong> IntegraêÂ§êÂ£o</p>
-<p><strong class="text-emerald-400">Por que ataca:</strong> 38% do churn da faixa R$ 500 cita "trocamos de CRM" como causa. Se a integraêÂ§êÂ£o for nativa (e nêÂ£o via Zapier que quebra), trocar de CRM deixa de ser razêÂ£o pra trocar de fintech.</p>
-<p><strong class="text-emerald-400">Impacto estimado:</strong> -1.5pp no churn mensal (premissa: 50% dos 38% que citam CRM ficariam se integraêÂ§êÂ£o fosse plug-and-play; conservador).</p>
-<p><strong class="text-emerald-400">Custo:</strong> R$ 60k (2 devs sêÂªnior êâ 6 semanas). Custo recorrente: ~R$ 5k/mêÂªs de manutenêÂ§êÂ£o.</p>
-<p><strong class="text-emerald-400">Risco principal:</strong> CRMs mudam API de forma quebrêÂ¡vel. Mitigar com testes de regressêÂ£o automatizados e SLA com fornecedor.</p>
+<p><strong>Ideia 3 — "Conector nativo com os 3 CRMs mais usados"</strong></p>
+<p class="mt-2"><strong class="text-emerald-400">Categoria:</strong> Integração</p>
+<p><strong class="text-emerald-400">Por que ataca:</strong> 38% do churn da faixa R$ 500 cita "trocamos de CRM" como causa. Se a integração for nativa (e não via Zapier que quebra), trocar de CRM deixa de ser razão pra trocar de fintech.</p>
+<p><strong class="text-emerald-400">Impacto estimado:</strong> -1.5pp no churn mensal (premissa: 50% dos 38% que citam CRM ficariam se integração fosse plug-and-play; conservador).</p>
+<p><strong class="text-emerald-400">Custo:</strong> R$ 60k (2 devs sênior × 6 semanas). Custo recorrente: ~R$ 5k/mês de manutenção.</p>
+<p><strong class="text-emerald-400">Risco principal:</strong> CRMs mudam API de forma quebrável. Mitigar com testes de regressão automatizados e SLA com fornecedor.</p>
 </div>
-<p class="text-sm text-neutral-400 mt-3">Carlos chega na reuniêÂ£o com 5 dessas. NêÂ£o êÂ© "ideias genêÂ©ricas" ê¢â¬â êÂ© proposta defensêÂ¡vel.</p>
+<p class="text-sm text-neutral-400 mt-3">Carlos chega na reunião com 5 dessas. Não é "ideias genéricas" — é proposta defensável.</p>
 </div>
 
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-5">
-<h3 class="font-bold text-emerald-400 mb-3">ê°Å¸ââ¬ VariaêÂ§êÂµes testadas</h3>
+<h3 class="font-bold text-emerald-400 mb-3">🔀 Variações testadas</h3>
 <div class="space-y-3 text-sm text-neutral-300">
-<div><strong class="text-emerald-400">A ê¢â¬â Quando vocêÂª NêÆO tem dados de churn por causa:</strong> adicionar "primeiro me sugere 3 jeitos de descobrir essa info em 1 semana, depois gera as ideias".</div>
-<div><strong class="text-emerald-400">B ê¢â¬â Quando o boss prefere apresentaêÂ§êÂ£o visual:</strong> trocar "tabela markdown" por "matriz 2x2 impacto vs esforêÂ§o, com cada ideia numerada".</div>
-<div><strong class="text-emerald-400">C ê¢â¬â Pra startups early-stage com pouco dado:</strong> remover "premissa quantitativa", trocar por "qual experimento de 1 sprint validaria essa ideia".</div>
-<div><strong class="text-emerald-400">D ê¢â¬â Sem cliente B2B, êÂ© B2C:</strong> contexto muda (NPS importa mais, ticket menor, volume maior). Estrutura do prompt êÂ© a mesma.</div>
+<div><strong class="text-emerald-400">A — Quando você NÃO tem dados de churn por causa:</strong> adicionar "primeiro me sugere 3 jeitos de descobrir essa info em 1 semana, depois gera as ideias".</div>
+<div><strong class="text-emerald-400">B — Quando o boss prefere apresentação visual:</strong> trocar "tabela markdown" por "matriz 2x2 impacto vs esforço, com cada ideia numerada".</div>
+<div><strong class="text-emerald-400">C — Pra startups early-stage com pouco dado:</strong> remover "premissa quantitativa", trocar por "qual experimento de 1 sprint validaria essa ideia".</div>
+<div><strong class="text-emerald-400">D — Sem cliente B2B, é B2C:</strong> contexto muda (NPS importa mais, ticket menor, volume maior). Estrutura do prompt é a mesma.</div>
 </div>
 </div>
 
 <div class="bg-amber-500/10 border border-amber-500/30 rounded-lg p-5 mb-5">
-<h3 class="font-bold text-amber-400 mb-2">ê¢Å¡Â  Erros ao adaptar</h3>
+<h3 class="font-bold text-amber-400 mb-2">⚠ Erros ao adaptar</h3>
 <ul class="text-sm text-neutral-300 space-y-2">
-<li>ê¢â¬Â¢ <strong>Esquecer o "veto de clichêÂªs"</strong> ê¢â¬â "Programa de fidelidade", "NPS", "CSM dedicado" voltam sempre. Vete explicitamente.</li>
-<li>ê¢â¬Â¢ <strong>Pedir "ideias diferentes" sem categorizar</strong> ê¢â¬â sem categorias explêÂ­citas, Claude entrega 5 variaêÂ§êÂµes da mesma famêÂ­lia.</li>
-<li>ê¢â¬Â¢ <strong>NêÂ£o exigir premissa numêÂ©rica</strong> ê¢â¬â sem isso vira chute. "Premissa explêÂ­cita" forêÂ§a raciocêÂ­nio.</li>
-<li>ê¢â¬Â¢ <strong>Pedir sêÂ³ ideias, sem ranking</strong> ê¢â¬â sem ranking vocêÂª chega na reuniêÂ£o com 5 alternativas e nenhuma defesa. Boss espera escolha.</li>
+<li>• <strong>Esquecer o "veto de clichês"</strong> — "Programa de fidelidade", "NPS", "CSM dedicado" voltam sempre. Vete explicitamente.</li>
+<li>• <strong>Pedir "ideias diferentes" sem categorizar</strong> — sem categorias explícitas, Claude entrega 5 variações da mesma família.</li>
+<li>• <strong>Não exigir premissa numérica</strong> — sem isso vira chute. "Premissa explícita" força raciocínio.</li>
+<li>• <strong>Pedir só ideias, sem ranking</strong> — sem ranking você chega na reunião com 5 alternativas e nenhuma defesa. Boss espera escolha.</li>
 </ul>
 </div>
 
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h3 class="font-bold text-emerald-400 mb-2">ê°Å¸âÅ  MêÂ©tricas</h3>
+<h3 class="font-bold text-emerald-400 mb-2">📊 Métricas</h3>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
 <div><div class="text-2xl font-bold text-emerald-400">12 min</div><div class="text-xs text-neutral-500">tempo total</div></div>
 <div><div class="text-2xl font-bold text-emerald-400">~50 min</div><div class="text-xs text-neutral-500">economizados</div></div>
 <div><div class="text-2xl font-bold text-emerald-400">3 iter</div><div class="text-xs text-neutral-500">de refino</div></div>
-<div><div class="text-2xl font-bold text-emerald-400">2 aprov</div><div class="text-xs text-neutral-500">de 5 ideias na reuniêÂ£o</div></div>
+<div><div class="text-2xl font-bold text-emerald-400">2 aprov</div><div class="text-xs text-neutral-500">de 5 ideias na reunião</div></div>
 </div>
 </div>
 </section>
@@ -272,141 +243,141 @@ RestriêÂ§êÂµes:
 <section class="mb-16">
 <div class="flex items-start space-x-4 mb-6">
 <span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">3</span>
-<div><div class="text-xs font-bold text-emerald-400 mb-1">CASE 3</div><h2 class="text-2xl font-bold">ê°Å¸âÅ¡ Estudar capêÂ­tulo denso pra prova/concurso</h2></div>
+<div><div class="text-xs font-bold text-emerald-400 mb-1">CASE 3</div><h2 class="text-2xl font-bold">📚 Estudar capítulo denso pra prova/concurso</h2></div>
 </div>
 
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-5">
-<h3 class="text-lg font-bold mb-3">CenêÂ¡rio</h3>
-<p class="text-neutral-300 mb-3">Ana estuda pra concurso de fiscal estadual. Tem 30 dias atêÂ© a prova. Faltam 7 capêÂ­tulos do livro de Direito TributêÂ¡rio pra revisar. Cada capêÂ­tulo tem ~50 pêÂ¡ginas. Ana nêÂ£o tem mais 50 pêÂ¡ginas êâ 7 capêÂ­tulos êâ 2 leituras de tempo.</p>
-<p class="text-neutral-300"><strong class="text-emerald-400">RestriêÂ§êÂµes reais:</strong> Ana precisa <em>memorizar</em>, nêÂ£o sêÂ³ entender. A banca cobra letra-de-lei (artigos especêÂ­ficos), distinêÂ§êÂµes entre conceitos parecidos (decadêÂªncia vs prescriêÂ§êÂ£o, taxa vs preêÂ§o pêÂºblico), e pegadinhas em "exceto", "salvo", "somente".</p>
+<h3 class="text-lg font-bold mb-3">Cenário</h3>
+<p class="text-neutral-300 mb-3">Ana estuda pra concurso de fiscal estadual. Tem 30 dias até a prova. Faltam 7 capítulos do livro de Direito Tributário pra revisar. Cada capítulo tem ~50 páginas. Ana não tem mais 50 páginas × 7 capítulos × 2 leituras de tempo.</p>
+<p class="text-neutral-300"><strong class="text-emerald-400">Restrições reais:</strong> Ana precisa <em>memorizar</em>, não só entender. A banca cobra letra-de-lei (artigos específicos), distinções entre conceitos parecidos (decadência vs prescrição, taxa vs preço público), e pegadinhas em "exceto", "salvo", "somente".</p>
 </div>
 
 <div class="bg-red-500/10 border border-red-500/30 rounded-lg p-5 mb-5">
-<h3 class="font-bold text-red-400 mb-2">ê¢ÂÅ Primeira tentativa</h3>
-<div class="bg-dark-800/50 rounded p-3 prompt-block text-sm text-neutral-400 mb-3">Me resume esse capêÂ­tulo de Direito TributêÂ¡rio: [cola 50 pêÂ¡ginas]</div>
-<p class="text-sm text-neutral-300"><strong class="text-red-400">O que Claude devolveu:</strong> um resumo bonito de 1 pêÂ¡gina explicando os conceitos principais. Bom pra entender. <strong>PêÂ©ssimo pra passar</strong>. NêÂ£o cobre artigos, nêÂ£o forêÂ§a memorizaêÂ§êÂ£o, nêÂ£o cria pegadinhas.</p>
-<p class="text-sm text-neutral-300 mt-2"><strong class="text-red-400">Por que falhou:</strong> Ana pediu o output errado. "Resumo" êÂ© o output certo pra <em>entender</em>. Pra <em>memorizar e responder banca</em>, o output certo êÂ© "flashcards + questêÂµes inêÂ©ditas + tabela comparativa + lista de pegadinhas".</p>
+<h3 class="font-bold text-red-400 mb-2">❌ Primeira tentativa</h3>
+<div class="bg-dark-800/50 rounded p-3 prompt-block text-sm text-neutral-400 mb-3">Me resume esse capítulo de Direito Tributário: [cola 50 páginas]</div>
+<p class="text-sm text-neutral-300"><strong class="text-red-400">O que Claude devolveu:</strong> um resumo bonito de 1 página explicando os conceitos principais. Bom pra entender. <strong>Péssimo pra passar</strong>. Não cobre artigos, não força memorização, não cria pegadinhas.</p>
+<p class="text-sm text-neutral-300 mt-2"><strong class="text-red-400">Por que falhou:</strong> Ana pediu o output errado. "Resumo" é o output certo pra <em>entender</em>. Pra <em>memorizar e responder banca</em>, o output certo é "flashcards + questões inéditas + tabela comparativa + lista de pegadinhas".</p>
 </div>
 
 <div class="bg-emerald-500/10 border border-emerald-500/30 rounded-lg p-5 mb-5">
-<h3 class="font-bold text-emerald-400 mb-3">ê¢Åâ¦ Prompt final (estudo ativo)</h3>
-<div class="bg-dark-800/50 rounded p-4 prompt-block text-sm text-neutral-200">Aja como professor sêÂªnior de Direito TributêÂ¡rio especializado em concursos pêÂºblicos. Seu papel êÂ© gerar material de revisêÂ£o ATIVA (nêÂ£o passiva). Eu vou colar um capêÂ­tulo do livro abaixo.
+<h3 class="font-bold text-emerald-400 mb-3">✅ Prompt final (estudo ativo)</h3>
+<div class="bg-dark-800/50 rounded p-4 prompt-block text-sm text-neutral-200">Aja como professor sênior de Direito Tributário especializado em concursos públicos. Seu papel é gerar material de revisão ATIVA (não passiva). Eu vou colar um capítulo do livro abaixo.
 
-Pra esse capêÂ­tulo, gere 4 saêÂ­das distintas, na ordem:
+Pra esse capítulo, gere 4 saídas distintas, na ordem:
 
-1. **Mapa visual em texto** (estrutura hierêÂ¡rquica): conceito raiz ê¢â â ramificaêÂ§êÂµes ê¢â â exceêÂ§êÂµes. Use indentaêÂ§êÂ£o. MêÂ¡x 30 linhas. Deve caber em 1 tela.
+1. **Mapa visual em texto** (estrutura hierárquica): conceito raiz → ramificações → exceções. Use indentação. Máx 30 linhas. Deve caber em 1 tela.
 
 2. **15 flashcards** no formato:
-   - Frente: pergunta direta ou definiêÂ§êÂ£o parcial ("a decadêÂªncia tributêÂ¡ria ocorre quando...")
-   - Verso: resposta com artigo de lei citado (ex.: "Art. 173, CTN ê¢â¬â em 5 anos contados...")
-   Misture: 5 sobre definiêÂ§êÂµes, 5 sobre artigos especêÂ­ficos, 5 sobre exceêÂ§êÂµes.
+   - Frente: pergunta direta ou definição parcial ("a decadência tributária ocorre quando...")
+   - Verso: resposta com artigo de lei citado (ex.: "Art. 173, CTN — em 5 anos contados...")
+   Misture: 5 sobre definições, 5 sobre artigos específicos, 5 sobre exceções.
 
-3. **10 questêÂµes inêÂ©ditas no estilo da banca FCC** (alternativas A-E, 1 correta). Inclua pelo menos:
-   - 3 questêÂµes com "exceto/salvo/somente" (pegadinhas clêÂ¡ssicas)
-   - 2 questêÂµes pedindo distinêÂ§êÂ£o entre conceitos parecidos
-   - 2 questêÂµes cobrando prazos/datas/limites numêÂ©ricos
-   - 3 questêÂµes mistas
-   Ao final, gabarito comentado linha-a-linha de cada alternativa explicando por que estêÂ¡ certa ou errada.
+3. **10 questões inéditas no estilo da banca FCC** (alternativas A-E, 1 correta). Inclua pelo menos:
+   - 3 questões com "exceto/salvo/somente" (pegadinhas clássicas)
+   - 2 questões pedindo distinção entre conceitos parecidos
+   - 2 questões cobrando prazos/datas/limites numéricos
+   - 3 questões mistas
+   Ao final, gabarito comentado linha-a-linha de cada alternativa explicando por que está certa ou errada.
 
-4. **Tabela de armadilhas**: cada linha êÂ© uma confusêÂ£o comum no tema (ex.: "decadêÂªncia X prescriêÂ§êÂ£o"), com 3 colunas: O que parece igual | A diferenêÂ§a crêÂ­tica | Como a banca pergunta isso.
+4. **Tabela de armadilhas**: cada linha é uma confusão comum no tema (ex.: "decadência X prescrição"), com 3 colunas: O que parece igual | A diferença crítica | Como a banca pergunta isso.
 
-RestriêÂ§êÂµes:
-- Cite SEMPRE artigo de lei quando aplicêÂ¡vel (CTN, CF, leis especêÂ­ficas)
-- NêÂ£o invente jurisprudêÂªncia. Se nêÂ£o tem certeza, diga.
-- NêÂ£o use jargêÂ£o acadêÂªmico. Quem estêÂ¡ estudando precisa de clareza, nêÂ£o de erudiêÂ§êÂ£o.
+Restrições:
+- Cite SEMPRE artigo de lei quando aplicável (CTN, CF, leis específicas)
+- Não invente jurisprudência. Se não tem certeza, diga.
+- Não use jargão acadêmico. Quem está estudando precisa de clareza, não de erudição.
 
-CapêÂ­tulo:
+Capítulo:
 [cole aqui]</div>
 </div>
 
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-5">
-<h3 class="font-bold text-emerald-400 mb-3">ê°Å¸âÂ¤ Trecho do output (1 dos 15 flashcards + 1 das 10 questêÂµes)</h3>
+<h3 class="font-bold text-emerald-400 mb-3">📤 Trecho do output (1 dos 15 flashcards + 1 das 10 questões)</h3>
 <div class="bg-dark-700/50 rounded p-4 text-sm text-neutral-300">
 <p><strong>Flashcard 7 / 15</strong></p>
-<p class="mt-1"><strong class="text-emerald-400">Frente:</strong> A obrigaêÂ§êÂ£o tributêÂ¡ria principal surge em qual momento?</p>
-<p><strong class="text-emerald-400">Verso:</strong> Com a ocorrêÂªncia do fato gerador (Art. 113, êÂ§1êÂº, CTN). Distinguir de "obrigaêÂ§êÂ£o acessêÂ³ria" que surge da legislaêÂ§êÂ£o tributêÂ¡ria (êÂ§2êÂº) ê¢â¬â nêÂ£o do fato gerador em si.</p>
+<p class="mt-1"><strong class="text-emerald-400">Frente:</strong> A obrigação tributária principal surge em qual momento?</p>
+<p><strong class="text-emerald-400">Verso:</strong> Com a ocorrência do fato gerador (Art. 113, §1º, CTN). Distinguir de "obrigação acessória" que surge da legislação tributária (§2º) — não do fato gerador em si.</p>
 <hr class="border-dark-600 my-3">
-<p><strong>QuestêÂ£o 4 / 10 (FCC-style)</strong></p>
-<p class="mt-1">A imunidade tributêÂ¡ria recêÂ­proca prevista no art. 150, VI, "a" da CF/88 NêÆO se aplica:</p>
-<p class="ml-4">A) ao patrimêÂ´nio da UniêÂ£o, Estados e MunicêÂ­pios entre si</p>
-<p class="ml-4">B) êÂ s autarquias e fundaêÂ§êÂµes instituêÂ­das pelo Poder PêÂºblico quanto ao patrimêÂ´nio vinculado êÂ s finalidades essenciais</p>
-<p class="ml-4">C) ao patrimêÂ´nio relacionado êÂ  exploraêÂ§êÂ£o de atividade econêÂ´mica regida por normas de direito privado</p>
+<p><strong>Questão 4 / 10 (FCC-style)</strong></p>
+<p class="mt-1">A imunidade tributária recíproca prevista no art. 150, VI, "a" da CF/88 NÃO se aplica:</p>
+<p class="ml-4">A) ao patrimônio da União, Estados e Municípios entre si</p>
+<p class="ml-4">B) às autarquias e fundações instituídas pelo Poder Público quanto ao patrimônio vinculado às finalidades essenciais</p>
+<p class="ml-4">C) ao patrimônio relacionado à exploração de atividade econômica regida por normas de direito privado</p>
 <p class="ml-4">D) aos templos de qualquer culto</p>
-<p class="ml-4">E) êÂ  dêÂ­vida ativa decorrente de tributos</p>
-<p class="mt-2"><strong class="text-emerald-400">Gabarito: C.</strong> ComentêÂ¡rio: o êÂ§3êÂº do art. 150 expressamente afasta a imunidade quando o ente pêÂºblico explora atividade econêÂ´mica em regime privado (concorrêÂªncia) ê¢â¬â a banca adora cobrar esse êÂ§3êÂº. As outras: A êÂ© o caput, B êÂ© o êÂ§2êÂº (incluêÂ­do), D êÂ© a alêÂ­nea "b" (imunidade religiosa, outro inciso), E nêÂ£o existe na CF ê¢â¬â pegadinha.</p>
+<p class="ml-4">E) à dívida ativa decorrente de tributos</p>
+<p class="mt-2"><strong class="text-emerald-400">Gabarito: C.</strong> Comentário: o §3º do art. 150 expressamente afasta a imunidade quando o ente público explora atividade econômica em regime privado (concorrência) — a banca adora cobrar esse §3º. As outras: A é o caput, B é o §2º (incluído), D é a alínea "b" (imunidade religiosa, outro inciso), E não existe na CF — pegadinha.</p>
 </div>
 </div>
 
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6 mb-5">
-<h3 class="font-bold text-emerald-400 mb-3">ê°Å¸ââ¬ VariaêÂ§êÂµes testadas</h3>
+<h3 class="font-bold text-emerald-400 mb-3">🔀 Variações testadas</h3>
 <div class="space-y-3 text-sm text-neutral-300">
-<div><strong class="text-emerald-400">A ê¢â¬â Concurso de banca CESPE/Cebraspe (Certo/Errado):</strong> trocar formato das 10 questêÂµes pra "Certo ou Errado" + comentêÂ¡rio. CESPE pega muito em sutilezas ê¢â¬â ajustar "pegadinhas" pra esse formato.</div>
-<div><strong class="text-emerald-400">B ê¢â¬â Pra revisêÂ£o na vêÂ©spera (10 min):</strong> sêÂ³ o mapa visual + tabela de armadilhas (sem flashcards/questêÂµes). êâ° revisêÂ£o rêÂ¡pida, nêÂ£o aprendizado.</div>
-<div><strong class="text-emerald-400">C ê¢â¬â Pra primeira leitura (entender, nêÂ£o memorizar):</strong> sêÂ³ o mapa visual + "explique cada nêÂ³ como se eu nunca tivesse estudado isso" ê¢â¬â pula questêÂµes.</div>
-<div><strong class="text-emerald-400">D ê¢â¬â Outras matêÂ©rias alêÂ©m de Direito:</strong> Medicina, Engenharia, Concursos BancêÂ¡rios ê¢â¬â mesma estrutura, trocar "Art. CTN" por "fonte especêÂ­fica da matêÂ©ria".</div>
+<div><strong class="text-emerald-400">A — Concurso de banca CESPE/Cebraspe (Certo/Errado):</strong> trocar formato das 10 questões pra "Certo ou Errado" + comentário. CESPE pega muito em sutilezas — ajustar "pegadinhas" pra esse formato.</div>
+<div><strong class="text-emerald-400">B — Pra revisão na véspera (10 min):</strong> só o mapa visual + tabela de armadilhas (sem flashcards/questões). É revisão rápida, não aprendizado.</div>
+<div><strong class="text-emerald-400">C — Pra primeira leitura (entender, não memorizar):</strong> só o mapa visual + "explique cada nó como se eu nunca tivesse estudado isso" — pula questões.</div>
+<div><strong class="text-emerald-400">D — Outras matérias além de Direito:</strong> Medicina, Engenharia, Concursos Bancários — mesma estrutura, trocar "Art. CTN" por "fonte específica da matéria".</div>
 </div>
 </div>
 
 <div class="bg-amber-500/10 border border-amber-500/30 rounded-lg p-5 mb-5">
-<h3 class="font-bold text-amber-400 mb-2">ê¢Å¡Â  Erros ao adaptar</h3>
+<h3 class="font-bold text-amber-400 mb-2">⚠ Erros ao adaptar</h3>
 <ul class="text-sm text-neutral-300 space-y-2">
-<li>ê¢â¬Â¢ <strong>Pedir "resumo" sem especificar uso</strong> ê¢â¬â entender ê¢â°Â  memorizar ê¢â°Â  responder prova. Cada objetivo pede output diferente.</li>
-<li>ê¢â¬Â¢ <strong>NêÂ£o vetar invenêÂ§êÂ£o de jurisprudêÂªncia</strong> ê¢â¬â Claude inventa STF/STJ com nome que parece verdadeiro. Sempre dizer "se nêÂ£o tem certeza, diga; nêÂ£o invente".</li>
-<li>ê¢â¬Â¢ <strong>Esquecer de pedir gabarito comentado</strong> ê¢â¬â questêÂ£o sem comentêÂ¡rio vocêÂª decora resposta sem entender erro.</li>
-<li>ê¢â¬Â¢ <strong>NêÂ£o especificar banca</strong> ê¢â¬â FCC, CESPE, FGV, IBFC têÂªm "personalidades" diferentes. Cada uma cobra de jeito especêÂ­fico.</li>
+<li>• <strong>Pedir "resumo" sem especificar uso</strong> — entender ≠ memorizar ≠ responder prova. Cada objetivo pede output diferente.</li>
+<li>• <strong>Não vetar invenção de jurisprudência</strong> — Claude inventa STF/STJ com nome que parece verdadeiro. Sempre dizer "se não tem certeza, diga; não invente".</li>
+<li>• <strong>Esquecer de pedir gabarito comentado</strong> — questão sem comentário você decora resposta sem entender erro.</li>
+<li>• <strong>Não especificar banca</strong> — FCC, CESPE, FGV, IBFC têm "personalidades" diferentes. Cada uma cobra de jeito específico.</li>
 </ul>
 </div>
 
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-5">
-<h3 class="font-bold text-emerald-400 mb-2">ê°Å¸âÅ  MêÂ©tricas</h3>
+<h3 class="font-bold text-emerald-400 mb-2">📊 Métricas</h3>
 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
-<div><div class="text-2xl font-bold text-emerald-400">8 min</div><div class="text-xs text-neutral-500">tempo (por capêÂ­tulo)</div></div>
+<div><div class="text-2xl font-bold text-emerald-400">8 min</div><div class="text-xs text-neutral-500">tempo (por capítulo)</div></div>
 <div><div class="text-2xl font-bold text-emerald-400">~2h</div><div class="text-xs text-neutral-500">economizados/cap</div></div>
-<div><div class="text-2xl font-bold text-emerald-400">7</div><div class="text-xs text-neutral-500">capêÂ­tulos prontos em 1h</div></div>
-<div><div class="text-2xl font-bold text-emerald-400">+18%</div><div class="text-xs text-neutral-500">simulados pêÂ³s-uso</div></div>
+<div><div class="text-2xl font-bold text-emerald-400">7</div><div class="text-xs text-neutral-500">capítulos prontos em 1h</div></div>
+<div><div class="text-2xl font-bold text-emerald-400">+18%</div><div class="text-xs text-neutral-500">simulados pós-uso</div></div>
 </div>
 </div>
 </section>
 
-<!-- ============ PADRêÆO ABSTRAêÂDO ============ -->
+<!-- ============ PADRÃO ABSTRAÍDO ============ -->
 <section class="mb-16">
 <div class="flex items-start space-x-4 mb-6">
-<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">ê¢Ëâ¦</span>
-<h2 class="text-2xl font-bold">ê°Å¸Â§Â  O padrêÂ£o por trêÂ¡s dos 3 cases</h2>
+<span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">★</span>
+<h2 class="text-2xl font-bold">🧠 O padrão por trás dos 3 cases</h2>
 </div>
-<p class="text-neutral-300 mb-4">Reparou que os 3 prompts finais seguem a mesma anatomia? NêÂ£o êÂ© coincidêÂªncia. êâ° a estrutura que Claude precisa pra entregar valor real no N1, em qualquer êÂ¡rea:</p>
+<p class="text-neutral-300 mb-4">Reparou que os 3 prompts finais seguem a mesma anatomia? Não é coincidência. É a estrutura que Claude precisa pra entregar valor real no N1, em qualquer área:</p>
 <div class="bg-dark-800 rounded-xl border border-dark-600 p-6">
 <ol class="space-y-3 text-sm text-neutral-300">
-<li><strong class="text-emerald-400">1. Papel especêÂ­fico</strong> ê¢â¬â nêÂ£o "aja como assistente", mas "aja como diretor de Product Growth de fintech B2B". O nicho informa o tom, o vocabulêÂ¡rio, o que ele recusa.</li>
-<li><strong class="text-emerald-400">2. Contexto com restriêÂ§êÂµes reais</strong> ê¢â¬â o que vocêÂª PODE e NêÆO PODE oferecer. Sem isso, Claude inventa.</li>
-<li><strong class="text-emerald-400">3. Tarefa decomposta em estrutura obrigatêÂ³ria</strong> ê¢â¬â "1. faêÂ§a X. 2. faêÂ§a Y. 3. faêÂ§a Z." Lista numerada > "faêÂ§a um e-mail bom".</li>
-<li><strong class="text-emerald-400">4. Vetos explêÂ­citos</strong> ê¢â¬â "nêÂ£o use estas palavras", "nêÂ£o invente jurisprudêÂªncia", "nêÂ£o use estas ideias clichêÂªs".</li>
-<li><strong class="text-emerald-400">5. PrêÂ³ximo passo / formato de saêÂ­da</strong> ê¢â¬â exatamente como Claude deve entregar. Tabela? E-mail? Bullets? Quantos itens?</li>
+<li><strong class="text-emerald-400">1. Papel específico</strong> — não "aja como assistente", mas "aja como diretor de Product Growth de fintech B2B". O nicho informa o tom, o vocabulário, o que ele recusa.</li>
+<li><strong class="text-emerald-400">2. Contexto com restrições reais</strong> — o que você PODE e NÃO PODE oferecer. Sem isso, Claude inventa.</li>
+<li><strong class="text-emerald-400">3. Tarefa decomposta em estrutura obrigatória</strong> — "1. faça X. 2. faça Y. 3. faça Z." Lista numerada > "faça um e-mail bom".</li>
+<li><strong class="text-emerald-400">4. Vetos explícitos</strong> — "não use estas palavras", "não invente jurisprudência", "não use estas ideias clichês".</li>
+<li><strong class="text-emerald-400">5. Próximo passo / formato de saída</strong> — exatamente como Claude deve entregar. Tabela? E-mail? Bullets? Quantos itens?</li>
 </ol>
 </div>
-<p class="text-neutral-300 mt-4">Decora esses 5 e vocêÂª sai do N1 com 60% do valor desbloqueado. Decora os prompts dos cases sem entender essa estrutura, e quando o contexto mudar vocêÂª reproduz prompts ruins.</p>
+<p class="text-neutral-300 mt-4">Decora esses 5 e você sai do N1 com 60% do valor desbloqueado. Decora os prompts dos cases sem entender essa estrutura, e quando o contexto mudar você reproduz prompts ruins.</p>
 </section>
 
 <!-- ============ RESUMO ============ -->
 <section class="mb-12">
 <div class="bg-gradient-to-br from-emerald-900/40 via-dark-800 to-dark-800 rounded-xl border border-emerald-500/30 p-8">
-<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½â</span> Resumo do MêÂ³dulo</h2>
+<h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">🎓</span> Resumo do Módulo</h2>
 <div class="space-y-3 mb-6 text-sm">
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Case 1 (atendimento)</strong> ê¢â¬â papel + restriêÂ§êÂ£o real + veto de clichêÂªs + prêÂ³ximo passo concreto.</div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Case 2 (ideias com ROI)</strong> ê¢â¬â categorias forêÂ§adas + premissa numêÂ©rica + veto de êÂ³bvio + ranking obrigatêÂ³rio.</div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Case 3 (estudo ativo)</strong> ê¢â¬â output errado mata estudo. Flashcards + questêÂµes + armadilhas &gt; resumo.</div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">PadrêÂ£o dos 5 ingredientes</strong> ê¢â¬â papel + contexto+restriêÂ§êÂ£o + estrutura obrigatêÂ³ria + vetos + formato. Vale pra tudo.</div></div>
-<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Tempo mêÂ©dio economizado por case</strong> ê¢â¬â 25-50 min, com 2-3 iteraêÂ§êÂµes.</div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Case 1 (atendimento)</strong> — papel + restrição real + veto de clichês + próximo passo concreto.</div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Case 2 (ideias com ROI)</strong> — categorias forçadas + premissa numérica + veto de óbvio + ranking obrigatório.</div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Case 3 (estudo ativo)</strong> — output errado mata estudo. Flashcards + questões + armadilhas &gt; resumo.</div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Padrão dos 5 ingredientes</strong> — papel + contexto+restrição + estrutura obrigatória + vetos + formato. Vale pra tudo.</div></div>
+<div class="flex items-start space-x-3"><span class="text-emerald-400 mt-1">✓</span><div><strong class="text-white">Tempo médio economizado por case</strong> — 25-50 min, com 2-3 iterações.</div></div>
 </div>
-<div class="bg-dark-800/50 rounded-lg p-4 mb-6"><h3 class="font-semibold text-emerald-400 mb-2">PrêÂ³ximo MêÂ³dulo:</h3><p class="text-neutral-300">1.4 ê¢â¬â Walkthrough cARCKHÉtogrêÂ¡fico: a jornada completa de um trabalho real, do zero ao entregue.</p></div>
+<div class="bg-dark-800/50 rounded-lg p-4 mb-6"><h3 class="font-semibold text-emerald-400 mb-2">Próximo Módulo:</h3><p class="text-neutral-300">1.4 — Walkthrough cinematográfico: a jornada completa de um trabalho real, do zero ao entregue.</p></div>
 <div class="flex flex-col sm:flex-row gap-4">
-<a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition">ê¢â Â Voltar para Trilha</a>
-<a href="modulo-1-4.html" class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition">PrêÂ³ximo MêÂ³dulo ê¢â â</a>
+<a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition">← Voltar para Trilha</a>
+<a href="modulo-1-4.html" class="flex-1 text-center px-6 py-3 bg-emerald-600 text-white rounded-lg font-semibold hover:bg-emerald-500 transition">Próximo Módulo →</a>
 </div>
 </div>
 </section>
 
 </main>
-<footer class="border-t border-dark-600 py-8"><div class="max-w-6xl mx-auto px-4 text-center text-sm text-neutral-500"><a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a></div></footer>
+<footer class="border-t border-dark-600 py-8"><div class="max-w-6xl mx-auto px-4 text-center text-sm text-neutral-500"><a href="https://linnoff88-dev.github.io/arckhe-5niveiscc" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI.CLUB</a></div></footer>
 <script>const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement;if(localStorage.getItem('theme')==='light'){h.classList.remove('dark');di.classList.remove('hidden');}else{li.classList.remove('hidden');}tt.addEventListener('click',()=>{di.classList.toggle('hidden');li.classList.toggle('hidden');h.classList.toggle('dark');localStorage.setItem('theme',h.classList.contains('dark')?'dark':'light');});</script>
 </body></html>

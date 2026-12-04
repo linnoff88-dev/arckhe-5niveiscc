@@ -1,128 +1,99 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="dark"><head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="pt-BR" class="dark"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>5.3 O que vender e descobrir | T5</title>
 <script src="https://cdn.tailwindcss.com"></script>
-<script>tailwind.config={darkMode:'class',theme:{extend:{colors:{primary:'#6C67BD',dark:{600:'#374151',700:'#1f2937',800:'#111827',900:'#0a0f1c'}}}}}</script>
+<script>tailwind.config={darkMode:'class',theme:{extend:{colors:{primary:'#FACC15',dark:{600:'#374151',700:'#1f2937',800:'#111827',900:'#0a0f1c'}}}}}</script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>body{font-family:'Inter',sans-serif}.dark body{background-color:#0a0f1c}
 html:not(.dark) body{background-color:#f8fafc}html:not(.dark) .bg-dark-900{background-color:#fff}html:not(.dark) .bg-dark-900\/95{background-color:rgba(255,255,255,.95)}html:not(.dark) .bg-dark-800{background-color:#f9fafb}html:not(.dark) .bg-dark-800\/50{background-color:rgba(249,250,251,.5)}html:not(.dark) .bg-dark-700{background-color:#f3f4f6}html:not(.dark) .bg-dark-600{background-color:#e5e7eb}html:not(.dark) .text-neutral-100{color:#111827}html:not(.dark) .text-neutral-300{color:#4b5563}html:not(.dark) .text-neutral-400{color:#6b7280}html:not(.dark) .text-neutral-500{color:#9ca3af}html:not(.dark) .border-dark-600{border-color:#d1d5db}html:not(.dark) [class*="bg-gradient-to"]{background-image:none!important}
-html:not(.dark) .text-sky-400{color:#697B93}html:not(.dark) .hover\:text-sky-300:hover{color:#697B93}
+html:not(.dark) .text-sky-400{color:#0369a1}html:not(.dark) .hover\:text-sky-300:hover{color:#0284c7}
 html:not(.dark) .text-teal-400{color:#0f766e}html:not(.dark) .bg-teal-500\/10{background-color:rgba(15,118,110,.08)}html:not(.dark) .bg-teal-500\/20{background-color:rgba(15,118,110,.12)}html:not(.dark) .border-teal-500\/30{border-color:rgba(15,118,110,.3)}html:not(.dark) .bg-teal-600{background-color:#0f766e}html:not(.dark) .hover\:bg-teal-500:hover{background-color:#14b8a6}
 html:not(.dark) .text-red-400{color:#b91c1c}html:not(.dark) .bg-red-500\/10{background-color:rgba(185,28,28,.08)}html:not(.dark) .border-red-500\/30{border-color:rgba(185,28,28,.3)}
-html:not(.dark) .text-rose-400{color:#be123c}html:not(.dark) .bg-rose-500\/10{background-color:rgba(190,18,60,.08)}html:not(.dark) .bg-rose-500\/20{background-color:rgba(190,18,60,.12)}html:not(.dark) .border-rose-500\/30{border-color:rgba(190,18,60,.3)}html:not(.dark) .bg-rose-600{background-color:#be123c}html:not(.dark) .hover\:bg-rose-500:hover{background-color:#e11d48}
-/* === ARCKHÉ Responsive === */
-@media (max-width: 768px) {
-    body { font-size: 15px; }
-    .wrap, .container, .maxw { padding: 0 1rem; }
-    h1 { font-size: 1.8rem; }
-    h2 { font-size: 1.4rem; }
-    h3 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .nav, .menu { flex-wrap: wrap; }
-    .btn, .cta { width: 100%; text-align: center; }
-    .hero, .banner { padding: 2rem 1rem; }
-    table { display: block; overflow-x: auto; }
-    pre { font-size: 0.8rem; overflow-x: auto; }
-    img, video { max-width: 100%; height: auto; }
-}
-@media (max-width: 480px) {
-    body { font-size: 14px; }
-    h1 { font-size: 1.5rem; }
-    h2 { font-size: 1.2rem; }
-    .grid, .cols { grid-template-columns: 1fr; }
-    .btn, .cta { padding: 0.7rem 1rem; }
-}
-@media (min-width: 1200px) {
-    .wrap, .container { max-width: 1100px; margin: 0 auto; }
-}
-/* Viewport meta (se não existir) */
-
-</style></head><body class="text-neutral-100">
-<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-14"><div class="flex items-center space-x-4"><a href="../../index.html" class="flex items-center space-x-2"><span class="text-2xl">ê°Å¸ÂªÅ</span><span class="font-bold text-lg hidden sm:inline">5 NêÂ­veis do Claude</span></a><span class="text-neutral-600">|</span><a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI</a></div><div class="flex items-center space-x-1 sm:space-x-2"><a href="../trilha1/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Entusiasta</span></a><a href="../trilha2/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Iniciante</span></a><a href="../trilha3/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition"><span class="sm:hidden">T3</span><span class="hidden sm:inline">IntermediêÂ¡rio</span></a><a href="../trilha4/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition"><span class="sm:hidden">T4</span><span class="hidden sm:inline">AvanêÂ§ado</span></a><a href="index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-teal-400 bg-teal-500/10"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Arquiteto</span></a><a href="../trilha6/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition"><span class="sm:hidden">T6</span><span class="hidden sm:inline">Prova</span></a><button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition ml-1"><svg id="theme-toggle-dark-icon" class="hidden w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"/></svg><svg id="theme-toggle-light-icon" class="hidden w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0z" clip-rule="evenodd"/></svg></button></div></div></div></nav>
+html:not(.dark) .text-rose-400{color:#be123c}html:not(.dark) .bg-rose-500\/10{background-color:rgba(190,18,60,.08)}html:not(.dark) .bg-rose-500\/20{background-color:rgba(190,18,60,.12)}html:not(.dark) .border-rose-500\/30{border-color:rgba(190,18,60,.3)}html:not(.dark) .bg-rose-600{background-color:#be123c}html:not(.dark) .hover\:bg-rose-500:hover{background-color:#e11d48}</style></head><body class="text-neutral-100">
+<nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex justify-between items-center h-14"><div class="flex items-center space-x-4"><a href="../../index.html" class="flex items-center space-x-2"><span class="text-2xl">🪜</span><span class="font-bold text-lg hidden sm:inline">5 Níveis do Claude</span></a><span class="text-neutral-600">|</span><a href="https://linnoff88-dev.github.io/arckhe-5niveiscc" target="_blank" class="text-sky-400 hover:text-sky-300 text-sm font-medium">ARCKHÉ AI.CLUB</a></div><div class="flex items-center space-x-1 sm:space-x-2"><a href="../trilha1/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Entusiasta</span></a><a href="../trilha2/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10 transition"><span class="sm:hidden">T2</span><span class="hidden sm:inline">Iniciante</span></a><a href="../trilha3/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Intermediário</span></a><a href="../trilha4/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Avançado</span></a><a href="index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-teal-400 bg-teal-500/10"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Arquiteto</span></a><a href="../trilha6/index.html" class="px-2 sm:px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-neutral-400 hover:text-rose-400 hover:bg-rose-500/10 transition"><span class="sm:hidden">T6</span><span class="hidden sm:inline">Prova</span></a><button id="theme-toggle" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition ml-1"><svg id="theme-toggle-dark-icon" class="hidden w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"/></svg><svg id="theme-toggle-light-icon" class="hidden w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0z" clip-rule="evenodd"/></svg></button></div></div></div></nav>
 
 <main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
-<nav class="text-sm text-neutral-500 mb-6"><a href="../../index.html" class="hover:text-teal-400">InêÂ­cio</a> / <a href="index.html" class="hover:text-teal-400">Trilha 5</a> / <span class="text-neutral-300">MêÂ³dulo 5.3</span></nav>
+<nav class="text-sm text-neutral-500 mb-6"><a href="../../index.html" class="hover:text-teal-400">Início</a> / <a href="index.html" class="hover:text-teal-400">Trilha 5</a> / <span class="text-neutral-300">Módulo 5.3</span></nav>
 
-<header class="mb-10"><span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-teal-500/20 text-teal-400 border border-teal-500/30 mb-3">MêâDULO 5.3 êÂ· ~25 min êÂ· FINAL</span><h1 class="text-3xl sm:text-4xl font-extrabold mb-3">ê°Å¸âÂ¼ O que vender e como descobrir o que jêÂ¡ existe</h1><p class="text-lg text-neutral-300">A skill de maior alavancagem do N5 nêÂ£o êÂ© construir do zero ê¢â¬â êÂ© descobrir o que a comunidade jêÂ¡ fez e adaptar pro contexto do cliente.</p></header>
+<header class="mb-10"><span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-teal-500/20 text-teal-400 border border-teal-500/30 mb-3">MÓDULO 5.3 · ~25 min · FINAL</span><h1 class="text-3xl sm:text-4xl font-extrabold mb-3">💼 O que vender e como descobrir o que já existe</h1><p class="text-lg text-neutral-300">A skill de maior alavancagem do N5 não é construir do zero — é descobrir o que a comunidade já fez e adaptar pro contexto do cliente.</p></header>
 
-<section class="mb-12"><div class="flex items-start space-x-4 mb-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold mt-1">ê°Å¸âÅ¡ CatêÂ¡logo da comunidade (5k+ skills, 800+ MCPs, 3k+ marketplaces)</h2></div>
-<p class="text-neutral-300 mb-4">Em maio/2026 o ecossistema jêÂ¡ tem mais de <strong class="text-teal-400">5.000 skills publicadas</strong>, <strong class="text-teal-400">800+ MCP servers</strong>, <strong class="text-teal-400">3.000+ marketplaces</strong> de plugins. Maioria open-source, muita coisa madura.</p>
-<p class="text-neutral-300">Quem entra no N5 achando que precisa criar tudo do zero estêÂ¡ jogando 80% do tempo fora. Quem garimpa primeiro entrega cliente em 1 semana em vez de 1 mêÂªs.</p>
+<section class="mb-12"><div class="flex items-start space-x-4 mb-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold mt-1">📚 Catálogo da comunidade (5k+ skills, 800+ MCPs, 3k+ marketplaces)</h2></div>
+<p class="text-neutral-300 mb-4">Em maio/2026 o ecossistema já tem mais de <strong class="text-teal-400">5.000 skills publicadas</strong>, <strong class="text-teal-400">800+ MCP servers</strong>, <strong class="text-teal-400">3.000+ marketplaces</strong> de plugins. Maioria open-source, muita coisa madura.</p>
+<p class="text-neutral-300">Quem entra no N5 achando que precisa criar tudo do zero está jogando 80% do tempo fora. Quem garimpa primeiro entrega cliente em 1 semana em vez de 1 mês.</p>
 </section>
 
-<section class="mb-12"><div class="flex items-start space-x-4 mb-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold mt-1">ê°Å¸âÂ Onde garimpar</h2></div>
+<section class="mb-12"><div class="flex items-start space-x-4 mb-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold mt-1">🔍 Onde garimpar</h2></div>
 <ul class="text-sm text-neutral-300 space-y-2 ml-4 mb-4">
-  <li>ê¢â¬Â¢ <strong class="text-teal-400">Marketplace oficial Anthropic</strong> ê¢â¬â categorizado, verificado, seguro</li>
-  <li>ê¢â¬Â¢ <strong class="text-teal-400">GitHub</strong> ê¢â¬â busque "awesome-claude-code", "awesome-claude-skills"</li>
-  <li>ê¢â¬Â¢ <strong class="text-teal-400">X (Twitter)</strong> ê¢â¬â "claude code skill" + sua vertical (devops/sales/finance/legal)</li>
-  <li>ê¢â¬Â¢ <strong class="text-teal-400">Reddit</strong> ê¢â¬â r/ClaudeAI, r/LocalLLaMA têÂªm threads de implementaêÂ§êÂµes reais</li>
-  <li>ê¢â¬Â¢ <strong class="text-teal-400">Marketplaces verticais</strong> ê¢â¬â alguns sêÂ³ de devops, outros sêÂ³ de sales, etc.</li>
+  <li>• <strong class="text-teal-400">Marketplace oficial Anthropic</strong> — categorizado, verificado, seguro</li>
+  <li>• <strong class="text-teal-400">GitHub</strong> — busque "awesome-claude-code", "awesome-claude-skills"</li>
+  <li>• <strong class="text-teal-400">X (Twitter)</strong> — "claude code skill" + sua vertical (devops/sales/finance/legal)</li>
+  <li>• <strong class="text-teal-400">Reddit</strong> — r/ClaudeAI, r/LocalLLaMA têm threads de implementações reais</li>
+  <li>• <strong class="text-teal-400">Marketplaces verticais</strong> — alguns só de devops, outros só de sales, etc.</li>
 </ul>
 </section>
 
-<section class="mb-12"><div class="flex items-start space-x-4 mb-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold mt-1">ê°Å¸âÂ§ Como adaptar OSS sem virar refêÂ©m</h2></div>
-<p class="text-neutral-300 mb-4">Disciplina pra nêÂ£o ficar preso êÂ  versêÂ£o antiga:</p>
+<section class="mb-12"><div class="flex items-start space-x-4 mb-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold mt-1">🔧 Como adaptar OSS sem virar refém</h2></div>
+<p class="text-neutral-300 mb-4">Disciplina pra não ficar preso à versão antiga:</p>
 <ol class="text-sm text-neutral-300 space-y-2 ml-4">
-  <li><strong class="text-teal-400">1.</strong> Fork antes de mexer ê¢â¬â nêÂ£o edite o original</li>
-  <li><strong class="text-teal-400">2.</strong> Documente cada customizaêÂ§êÂ£o em CHANGELOG.md local</li>
-  <li><strong class="text-teal-400">3.</strong> Rebase periêÂ³dico do upstream (mensal) ê¢â¬â pega atualizaêÂ§êÂµes</li>
-  <li><strong class="text-teal-400">4.</strong> Contribua patches de volta quando faz sentido genêÂ©rico</li>
-  <li><strong class="text-teal-400">5.</strong> Se a customizaêÂ§êÂ£o vira maior que o original, êÂ© sinal de criar do zero</li>
+  <li><strong class="text-teal-400">1.</strong> Fork antes de mexer — não edite o original</li>
+  <li><strong class="text-teal-400">2.</strong> Documente cada customização em CHANGELOG.md local</li>
+  <li><strong class="text-teal-400">3.</strong> Rebase periódico do upstream (mensal) — pega atualizações</li>
+  <li><strong class="text-teal-400">4.</strong> Contribua patches de volta quando faz sentido genérico</li>
+  <li><strong class="text-teal-400">5.</strong> Se a customização vira maior que o original, é sinal de criar do zero</li>
 </ol>
 </section>
 
-<section class="mb-12"><div class="flex items-start space-x-4 mb-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold mt-1">ê°Å¸âÂ¼ Ofertas vendêÂ¡veis no NêÂ­vel 5</h2></div>
+<section class="mb-12"><div class="flex items-start space-x-4 mb-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold mt-1">💼 Ofertas vendáveis no Nível 5</h2></div>
 <div class="space-y-3">
-  <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><strong class="text-teal-400">RevisêÂ£o de PR 24/7</strong> <span class="text-neutral-500">ê¢â¬â R$ 8-15k/mêÂªs</span><p class="text-sm text-neutral-300 mt-1">SLA: comments em PR em &lt;30min apêÂ³s abrir. Substitui parte do code review humano.</p></div>
-  <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><strong class="text-teal-400">Triagem automêÂ¡tica de backlog</strong> <span class="text-neutral-500">ê¢â¬â R$ 5-12k/mêÂªs</span><p class="text-sm text-neutral-300 mt-1">Issues entram, Claude categoriza, prioriza, anexa contexto e atribui.</p></div>
-  <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><strong class="text-teal-400">Auditoria semanal</strong> <span class="text-neutral-500">ê¢â¬â R$ 6-10k/mêÂªs</span><p class="text-sm text-neutral-300 mt-1">SeguranêÂ§a, qualidade de cêÂ³digo, dêÂ­vida têÂ©cnica, dependêÂªncias.</p></div>
-  <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><strong class="text-teal-400">Briefing prêÂ©-call de cliente</strong> <span class="text-neutral-500">ê¢â¬â R$ 4-8k/mêÂªs</span><p class="text-sm text-neutral-300 mt-1">Pra times de vendas/CS: cada reuniêÂ£o com cliente vem com briefing antes.</p></div>
-  <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><strong class="text-teal-400">RelatêÂ³rio autêÂ´nomo</strong> <span class="text-neutral-500">ê¢â¬â R$ 3-7k/mêÂªs</span><p class="text-sm text-neutral-300 mt-1">Semanal/mensal ê¢â¬â mêÂ©tricas operacionais consolidadas pra diretoria.</p></div>
-  <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><strong class="text-teal-400">Monitor de competidores</strong> <span class="text-neutral-500">ê¢â¬â R$ 2-5k/mêÂªs</span><p class="text-sm text-neutral-300 mt-1">LêÂª site/redes/PRs dos concorrentes, alerta sobre lanêÂ§amentos.</p></div>
+  <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><strong class="text-teal-400">Revisão de PR 24/7</strong> <span class="text-neutral-500">— R$ 8-15k/mês</span><p class="text-sm text-neutral-300 mt-1">SLA: comments em PR em &lt;30min após abrir. Substitui parte do code review humano.</p></div>
+  <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><strong class="text-teal-400">Triagem automática de backlog</strong> <span class="text-neutral-500">— R$ 5-12k/mês</span><p class="text-sm text-neutral-300 mt-1">Issues entram, Claude categoriza, prioriza, anexa contexto e atribui.</p></div>
+  <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><strong class="text-teal-400">Auditoria semanal</strong> <span class="text-neutral-500">— R$ 6-10k/mês</span><p class="text-sm text-neutral-300 mt-1">Segurança, qualidade de código, dívida técnica, dependências.</p></div>
+  <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><strong class="text-teal-400">Briefing pré-call de cliente</strong> <span class="text-neutral-500">— R$ 4-8k/mês</span><p class="text-sm text-neutral-300 mt-1">Pra times de vendas/CS: cada reunião com cliente vem com briefing antes.</p></div>
+  <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><strong class="text-teal-400">Relatório autônomo</strong> <span class="text-neutral-500">— R$ 3-7k/mês</span><p class="text-sm text-neutral-300 mt-1">Semanal/mensal — métricas operacionais consolidadas pra diretoria.</p></div>
+  <div class="bg-dark-800 rounded-lg border border-dark-600 p-4"><strong class="text-teal-400">Monitor de competidores</strong> <span class="text-neutral-500">— R$ 2-5k/mês</span><p class="text-sm text-neutral-300 mt-1">Lê site/redes/PRs dos concorrentes, alerta sobre lançamentos.</p></div>
 </div>
-<p class="text-neutral-300 mt-4">Posicione como <strong class="text-teal-400">infraestrutura</strong>, nêÂ£o como "agente de IA". SLA mensurêÂ¡vel, recurring revenue, setup + manutenêÂ§êÂ£o.</p>
+<p class="text-neutral-300 mt-4">Posicione como <strong class="text-teal-400">infraestrutura</strong>, não como "agente de IA". SLA mensurável, recurring revenue, setup + manutenção.</p>
 </section>
 
-<section class="mb-12"><div class="flex items-start space-x-4 mb-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold mt-1">ê¢Å¡Â  Erros que destroem confianêÂ§a do cliente</h2></div>
+<section class="mb-12"><div class="flex items-start space-x-4 mb-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold mt-1">⚠ Erros que destroem confiança do cliente</h2></div>
 <div class="grid sm:grid-cols-2 gap-3">
-  <div class="bg-red-500/10 border border-red-500/30 rounded-lg p-4"><h3 class="font-semibold text-red-400 mb-1">ê¢ÂÅ Habilitar rotina sem dry-run</h3><p class="text-sm text-neutral-300">Cliente vêÂª primeiro bug, perde fêÂ©.</p></div>
-  <div class="bg-red-500/10 border border-red-500/30 rounded-lg p-4"><h3 class="font-semibold text-red-400 mb-1">ê¢ÂÅ Vender autonomia em tarefa criativa</h3><p class="text-sm text-neutral-300">Copywriting / posicionamento NêÆO automatize.</p></div>
-  <div class="bg-red-500/10 border border-red-500/30 rounded-lg p-4"><h3 class="font-semibold text-red-400 mb-1">ê¢ÂÅ Sem monitor de logs</h3><p class="text-sm text-neutral-300">Drift silencioso destrêÂ³i qualidade.</p></div>
-  <div class="bg-red-500/10 border border-red-500/30 rounded-lg p-4"><h3 class="font-semibold text-red-400 mb-1">ê¢ÂÅ SLA sem alêÂ§ada</h3><p class="text-sm text-neutral-300">"24/7" sem definir o que escala pra humano vira problema.</p></div>
-  <div class="bg-red-500/10 border border-red-500/30 rounded-lg p-4"><h3 class="font-semibold text-red-400 mb-1">ê¢ÂÅ Ignorar custo de tokens</h3><p class="text-sm text-neutral-300">Margem some sem vocêÂª perceber.</p></div>
-  <div class="bg-red-500/10 border border-red-500/30 rounded-lg p-4"><h3 class="font-semibold text-red-400 mb-1">ê¢ÂÅ Entregar sem runbook</h3><p class="text-sm text-neutral-300">Cliente fica sem saber operar quando vocêÂª sumir.</p></div>
+  <div class="bg-red-500/10 border border-red-500/30 rounded-lg p-4"><h3 class="font-semibold text-red-400 mb-1">❌ Habilitar rotina sem dry-run</h3><p class="text-sm text-neutral-300">Cliente vê primeiro bug, perde fé.</p></div>
+  <div class="bg-red-500/10 border border-red-500/30 rounded-lg p-4"><h3 class="font-semibold text-red-400 mb-1">❌ Vender autonomia em tarefa criativa</h3><p class="text-sm text-neutral-300">Copywriting / posicionamento NÃO automatize.</p></div>
+  <div class="bg-red-500/10 border border-red-500/30 rounded-lg p-4"><h3 class="font-semibold text-red-400 mb-1">❌ Sem monitor de logs</h3><p class="text-sm text-neutral-300">Drift silencioso destrói qualidade.</p></div>
+  <div class="bg-red-500/10 border border-red-500/30 rounded-lg p-4"><h3 class="font-semibold text-red-400 mb-1">❌ SLA sem alçada</h3><p class="text-sm text-neutral-300">"24/7" sem definir o que escala pra humano vira problema.</p></div>
+  <div class="bg-red-500/10 border border-red-500/30 rounded-lg p-4"><h3 class="font-semibold text-red-400 mb-1">❌ Ignorar custo de tokens</h3><p class="text-sm text-neutral-300">Margem some sem você perceber.</p></div>
+  <div class="bg-red-500/10 border border-red-500/30 rounded-lg p-4"><h3 class="font-semibold text-red-400 mb-1">❌ Entregar sem runbook</h3><p class="text-sm text-neutral-300">Cliente fica sem saber operar quando você sumir.</p></div>
 </div>
 </section>
 
-<section class="mb-12"><div class="flex items-start space-x-4 mb-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold mt-1">ê°Å¸ÂÂ Resumo dos 5 nêÂ­veis + prêÂ³ximo passo</h2></div>
+<section class="mb-12"><div class="flex items-start space-x-4 mb-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold mt-1">🏁 Resumo dos 5 níveis + próximo passo</h2></div>
 <div class="bg-dark-800 rounded-lg border border-dark-600 p-5 mb-4">
   <ul class="text-sm text-neutral-300 space-y-2">
-    <li>ê¢â¬Â¢ <strong class="text-teal-400">N1 Entusiasta</strong> ê¢â¬â chat puro, ~30min/dia poupados</li>
-    <li>ê¢â¬Â¢ <strong class="text-teal-400">N2 Iniciante</strong> ê¢â¬â projetos + conectores + arquivos, ~5h/sem</li>
-    <li>ê¢â¬Â¢ <strong class="text-teal-400">N3 IntermediêÂ¡rio</strong> ê¢â¬â co-work na sua mêÂ¡quina, ~10h/sem, R$ 5-15k/projeto</li>
-    <li>ê¢â¬Â¢ <strong class="text-teal-400">N4 AvanêÂ§ado</strong> ê¢â¬â Claude Code com paralelo, R$ 25-75k/projeto</li>
-    <li>ê¢â¬Â¢ <strong class="text-teal-400">N5 Arquiteto</strong> ê¢â¬â infra 24/7, R$ 8-15k/mêÂªs recorrente</li>
+    <li>• <strong class="text-teal-400">N1 Entusiasta</strong> — chat puro, ~30min/dia poupados</li>
+    <li>• <strong class="text-teal-400">N2 Iniciante</strong> — projetos + conectores + arquivos, ~5h/sem</li>
+    <li>• <strong class="text-teal-400">N3 Intermediário</strong> — co-work na sua máquina, ~10h/sem, R$ 5-15k/projeto</li>
+    <li>• <strong class="text-teal-400">N4 Avançado</strong> — Claude Code com paralelo, R$ 25-75k/projeto</li>
+    <li>• <strong class="text-teal-400">N5 Arquiteto</strong> — infra 24/7, R$ 8-15k/mês recorrente</li>
   </ul>
 </div>
-<p class="text-neutral-300">A cada nêÂ­vel: o trabalho cresce, a babêÂ¡ diminui. <strong class="text-teal-400">PrêÂ³ximo passo:</strong> a Prova Final (Trilha 6). FaêÂ§a honestamente ê¢â¬â ela revela onde vocêÂª realmente estêÂ¡, nêÂ£o onde acha que estêÂ¡.</p>
+<p class="text-neutral-300">A cada nível: o trabalho cresce, a babá diminui. <strong class="text-teal-400">Próximo passo:</strong> a Prova Final (Trilha 6). Faça honestamente — ela revela onde você realmente está, não onde acha que está.</p>
 </section>
 
 <section class="mb-12"><div class="bg-gradient-to-br from-teal-900/40 via-dark-800 to-dark-800 rounded-xl border border-teal-500/30 p-8">
-  <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">ê°Å¸Å½â</span> VocêÂª completou os 5 nêÂ­veis</h2>
+  <h2 class="text-2xl font-bold mb-6 flex items-center"><span class="mr-3">🎓</span> Você completou os 5 níveis</h2>
   <div class="space-y-3 mb-6 text-sm">
-    <div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">ê¢Åâ</span><div><strong class="text-white">5k+ skills, 800+ MCPs, 3k+ marketplaces</strong> ê¢â¬â comece descobrindo.</div></div>
-    <div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Garimpe</strong> em marketplaces oficiais, GitHub, X, Reddit.</div></div>
-    <div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">ê¢Åâ</span><div><strong class="text-white">Fork, documente, rebase</strong> ê¢â¬â nêÂ£o vire refêÂ©m.</div></div>
-    <div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">ê¢Åâ</span><div><strong class="text-white">6 ofertas vendêÂ¡veis</strong> com preêÂ§o de mercado.</div></div>
-    <div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">ê¢Åâ</span><div><strong class="text-white">6 erros que matam cliente</strong> ê¢â¬â evite todos.</div></div>
-    <div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">ê¢Åâ</span><div><strong class="text-white">5 nêÂ­veis fechados</strong> ê¢â¬â agora valide na Prova.</div></div>
+    <div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">✓</span><div><strong class="text-white">5k+ skills, 800+ MCPs, 3k+ marketplaces</strong> — comece descobrindo.</div></div>
+    <div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">✓</span><div><strong class="text-white">Garimpe</strong> em marketplaces oficiais, GitHub, X, Reddit.</div></div>
+    <div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">✓</span><div><strong class="text-white">Fork, documente, rebase</strong> — não vire refém.</div></div>
+    <div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">✓</span><div><strong class="text-white">6 ofertas vendáveis</strong> com preço de mercado.</div></div>
+    <div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">✓</span><div><strong class="text-white">6 erros que matam cliente</strong> — evite todos.</div></div>
+    <div class="flex items-start space-x-3"><span class="text-teal-400 mt-1">✓</span><div><strong class="text-white">5 níveis fechados</strong> — agora valide na Prova.</div></div>
   </div>
-  <div class="bg-dark-800/50 rounded-lg p-4 mb-6"><h3 class="font-semibold text-teal-400 mb-2">PrêÂ³ximo passo:</h3><p class="text-neutral-300">Trilha 6 ê¢â¬â Prova Final com 50 questêÂµes. Honestidade sem trapaêÂ§a.</p></div>
-  <div class="flex flex-col sm:flex-row gap-4"><a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition">ê¢â Â Voltar para Trilha</a><a href="../trilha6/index.html" class="flex-1 text-center px-6 py-3 bg-rose-600 text-white rounded-lg font-semibold hover:bg-rose-500 transition">ê°Å¸ÂÂ Fazer a Prova Final ê¢â â</a></div>
+  <div class="bg-dark-800/50 rounded-lg p-4 mb-6"><h3 class="font-semibold text-teal-400 mb-2">Próximo passo:</h3><p class="text-neutral-300">Trilha 6 — Prova Final com 50 questões. Honestidade sem trapaça.</p></div>
+  <div class="flex flex-col sm:flex-row gap-4"><a href="index.html" class="flex-1 text-center px-6 py-3 bg-dark-700 text-neutral-300 rounded-lg font-semibold hover:bg-dark-600 transition">← Voltar para Trilha</a><a href="../trilha6/index.html" class="flex-1 text-center px-6 py-3 bg-rose-600 text-white rounded-lg font-semibold hover:bg-rose-500 transition">🏁 Fazer a Prova Final →</a></div>
 </div></section>
 
 </main>
-<footer class="border-t border-dark-600 py-8"><div class="max-w-6xl mx-auto px-4 text-center text-sm text-neutral-500"><a href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI</a></div></footer>
+<footer class="border-t border-dark-600 py-8"><div class="max-w-6xl mx-auto px-4 text-center text-sm text-neutral-500"><a href="https://linnoff88-dev.github.io/arckhe-5niveiscc" target="_blank" class="text-sky-400 hover:text-sky-300">ARCKHÉ AI.CLUB</a></div></footer>
 <script>const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement;if(localStorage.getItem('theme')==='light'){h.classList.remove('dark');di.classList.remove('hidden');}else{li.classList.remove('hidden');}tt.addEventListener('click',()=>{di.classList.toggle('hidden');li.classList.toggle('hidden');h.classList.toggle('dark');localStorage.setItem('theme',h.classList.contains('dark')?'dark':'light');});</script>
 </body></html>
