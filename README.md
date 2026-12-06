@@ -56,4 +56,4 @@ Abra `index.html` no navegador. Sem build, sem servidor, sem dependências.
 - "Every Level of Claude Explained" (transcript em `/doc/resumo.txt`)
 - Versões PT-BR em `/doc/nivel_*.md`
 - Validação web (Maio/2026): Code w/ Claude, hooks, routines, dreaming, outcomes
-- Design system [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-5niveiscc)
+- Design system [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-5niveiscc/)
